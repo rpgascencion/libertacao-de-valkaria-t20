@@ -1,0 +1,114 @@
+{
+  "id": "libertacao-de-valkaria-t20",
+  "title": "Jornada Heroica: A Libertação de Valkaria (T20)",
+  "description": "Adaptação completa para Foundry VTT (v13 e v14) da Jornada Heroica: A Libertação de Valkaria (Tormenta20 JdA — Níveis 1 a 20). Inclui 6 aventuras importáveis em 1 clique, todas as 67 ameaças e guardiões das 20 Masmorras Divinas, Perigo Complexo, os 29 NPCs de Candeh'ssa com tokens oficiais em molduras T20, 21 mapas limpos sem numeração de mestre (10 mapas VTT coloridos + 10 mapas oficiais editados + Candeh'ssa), 24 diários completos, artefatos (O Desbravador, Lágrima de Valkaria, Ovo da Fênix), distinções (Andarilho do Horizonte e Cavaleiro Libertador), origem Criação dos Deuses (23 poderes Escolhido dos Deuses) e poderes concedidos do Panteão Clássico.",
+  "version": "1.0.0",
+  "compatibility": {
+    "minimum": "13",
+    "verified": "13",
+    "maximum": "14"
+  },
+  "authors": [
+    {
+      "name": "rpgascencion",
+      "url": "https://github.com/rpgascencion",
+      "flags": {}
+    }
+  ],
+  "relationships": {
+    "systems": [
+      {
+        "id": "tormenta20",
+        "type": "system",
+        "compatibility": {
+          "minimum": "1.5.0",
+          "verified": "1.5.025"
+        }
+      }
+    ]
+  },
+  "esmodules": [
+    "scripts/main.mjs"
+  ],
+  "packs": [
+    {
+      "name": "libertacao-valkaria-aventuras",
+      "label": "Libertação de Valkaria — Aventuras (Importar)",
+      "path": "packs/aventuras",
+      "type": "Adventure",
+      "system": "tormenta20",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "libertacao-valkaria-ameacas",
+      "label": "Libertação de Valkaria — Ameaças e NPCs",
+      "path": "packs/ameacas",
+      "type": "Actor",
+      "system": "tormenta20",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "libertacao-valkaria-itens",
+      "label": "Libertação de Valkaria — Itens, Distinções e Poderes",
+      "path": "packs/itens",
+      "type": "Item",
+      "system": "tormenta20",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "libertacao-valkaria-cenas",
+      "label": "Libertação de Valkaria — Mapas das 20 Masmorras",
+      "path": "packs/cenas",
+      "type": "Scene",
+      "system": "tormenta20",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "libertacao-valkaria-diarios",
+      "label": "Libertação de Valkaria — Diários e Guias",
+      "path": "packs/diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    }
+  ],
+  "packFolders": [
+    {
+      "name": "Jornada Heroica: A Libertação de Valkaria",
+      "sorting": "m",
+      "color": "#a32645",
+      "packs": [
+        "libertacao-valkaria-aventuras",
+        "libertacao-valkaria-ameacas",
+        "libertacao-valkaria-itens",
+        "libertacao-valkaria-cenas",
+        "libertacao-valkaria-diarios"
+      ],
+      "folders": []
+    }
+  ],
+  "url": "https://github.com/rpgascencion/libertacao-de-valkaria-t20",
+  "manifest": "https://raw.githubusercontent.com/rpgascencion/libertacao-de-valkaria-t20/main/module.json",
+  "download": "https://raw.githubusercontent.com/rpgascencion/libertacao-de-valkaria-t20/main/libertacao-de-valkaria-t20.zip",
+  "readme": "https://raw.githubusercontent.com/rpgascencion/libertacao-de-valkaria-t20/main/README.md"
+}
