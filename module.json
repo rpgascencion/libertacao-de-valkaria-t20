@@ -1,8 +1,8 @@
 {
   "id": "libertacao-de-valkaria-t20",
   "title": "Jornada Heroica: A Libertação de Valkaria (T20)",
-  "description": "Adaptação completa para Foundry VTT (v13 e v14) da Jornada Heroica: A Libertação de Valkaria (Tormenta20 JdA — Níveis 1 a 20). Inclui 6 aventuras importáveis em 1 clique, todas as 67 ameaças e guardiões das 20 Masmorras Divinas, Perigo Complexo, os 29 NPCs de Candeh'ssa com tokens oficiais em molduras T20, 21 mapas limpos sem numeração de mestre (10 mapas VTT coloridos + 10 mapas oficiais editados + Candeh'ssa), 24 diários completos, artefatos (O Desbravador, Lágrima de Valkaria, Ovo da Fênix), distinções (Andarilho do Horizonte e Cavaleiro Libertador), origem Criação dos Deuses (23 poderes Escolhido dos Deuses) e poderes concedidos do Panteão Clássico.",
-  "version": "1.0.0",
+  "description": "Adaptação completa para Foundry VTT (v13 e v14) da Jornada Heroica: A Libertação de Valkaria (Tormenta20 JdA — Níveis 1 a 20). Inclui 6 aventuras importáveis em 1 clique, todas as 67 ameaças e guardiões das 20 Masmorras Divinas, 2 Perigos Complexos (Procurar Covil ND 1 e Oficina Mágica ND 12), os 29 NPCs de Candeh'ssa com tokens oficiais em molduras T20, 21 mapas limpos sem numeração de mestre (10 mapas VTT coloridos + 10 mapas oficiais editados + Candeh'ssa), 24 diários completos, artefatos (O Desbravador, Lágrima de Valkaria, Ovo da Fênix), distinções (Andarilho do Horizonte e Cavaleiro Libertador), origem Criação dos Deuses (23 poderes Escolhido dos Deuses) e poderes concedidos do Panteão Clássico.",
+  "version": "1.0.1",
   "compatibility": {
     "minimum": "13",
     "verified": "13",
